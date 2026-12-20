@@ -1,1215 +1,158 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description"
-    content="LUMOORA Display â€” LED screen manufacturing, installation and display solutions for indoor, outdoor, curved, pole mount, wall mount, mobile and rental LED screens.">
-  <meta name="theme-color" content="#07133f">
-  <title>
-    LUMOORA DISPLAY | Brighter Displays. Bigger Impact.
-  </title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <style>
-    :root {
-      --navy: #07133f;
-      --blue: #1264ff;
-      --cyan: #19c9ff;
-      --pink: #e500b8;
-      --orange: #ff7a00;
-      --text: #101936;
-      --muted: #64708d;
-      --bg: #f6f8ff;
-      --white: #fff;
-      --line: #e4e8f5;
-      --shadow: 0 20px 60px rgba(11, 28, 79, .12);
-      --shadow-3d: 0 25px 50px -12px rgba(11, 28, 79, .25), 0 0 25px rgba(18, 100, 255, .08);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Inter, system-ui, sans-serif;
-      color: var(--text);
-      background: #fff;
-      line-height: 1.6;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    img {
-      display: block;
-      width: 100%;
-      object-fit: cover;
-    }
-
-    .container {
-      width: min(1180px, 92%);
-      margin: auto;
-    }
-
-    .gradient {
-      background: linear-gradient(90deg, #0a2cff, #bd00c7, #ff6900);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 13px 20px;
-      border-radius: 12px;
-      font-weight: 800;
-      border: 1px solid transparent;
-      transition: .25s;
-    }
-
-    .btn-primary {
-      background: var(--navy);
-      color: #fff;
-      box-shadow: 0 12px 30px rgba(7, 19, 63, .18);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 35px rgba(7, 19, 63, .25);
-    }
-
-    .btn-light {
-      background: #fff;
-      border-color: #dce2f3;
-      color: var(--navy);
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, .95);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(228, 232, 245, .8);
-    }
-
-    .nav {
-      height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .brand {
-      font-size: 30px;
-      font-weight: 900;
-      letter-spacing: -1.8px;
-      color: var(--navy);
-    }
-
-    .brand .oo {
-      display: inline-block;
-      font-size: 1.03em;
-      background: linear-gradient(120deg, #ff7200, #ff007d, #006dff, #00cfff);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .brand small {
-      font-size: 9px;
-      vertical-align: top;
-      margin-left: 3px;
-    }
-
-    .navlinks {
-      display: flex;
-      gap: 25px;
-      align-items: center;
-      font-size: 14px;
-      font-weight: 700;
-      color: #3e4864;
-    }
-
-    .navlinks a:hover {
-      color: var(--blue);
-    }
-
-    .menu {
-      display: none;
-      border: 0;
-      background: #edf3ff;
-      color: var(--navy);
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      transition: all .2s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .menu:hover,
-    .menu:active {
-      background: #d9e5ff;
-      color: var(--blue);
-    }
-
-    .hero {
-      background: radial-gradient(circle at 80% 20%, rgba(18, 100, 255, .16), transparent 30%), linear-gradient(135deg, #f8fbff 0%, #fff 55%, #f5f7ff 100%);
-      padding: 70px 0 85px;
-      overflow: hidden;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.02fr .98fr;
-      gap: 55px;
-      align-items: center;
-    }
-
-    .kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #edf3ff;
-      border: 1px solid #d9e5ff;
-      padding: 7px 12px;
-      border-radius: 999px;
-      color: #1648c8;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: .4px;
-    }
-
-    h1 {
-      font-size: clamp(44px, 6vw, 78px);
-      line-height: .98;
-      letter-spacing: -4px;
-      margin: 18px 0;
-    }
-
-    .hero p {
-      font-size: 18px;
-      color: var(--muted);
-      max-width: 640px;
-    }
-
-    .actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin: 28px 0;
-    }
-
-    .stats {
-      display: flex;
-      gap: 28px;
-      flex-wrap: wrap;
-      margin-top: 28px;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 22px;
-      color: var(--navy);
-    }
-
-    .stat span {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .hero-media {
-      position: relative;
-      display: flex;
-      justify-content: center;
-    }
-
-    .hero-card {
-      background: #07133f;
-      border-radius: 26px;
-      padding: 10px;
-      box-shadow: 0 35px 90px rgba(7, 19, 63, .25);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-      width: 100%;
-      max-width: 480px;
-      margin: 0 auto;
-    }
-
-    .hero-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 40px 100px rgba(7, 19, 63, .3);
-    }
-
-    .hero-card img {
-      width: 100%;
-      height: auto;
-      object-fit: contain;
-      border-radius: 18px;
-    }
-
-    .glow {
-      position: absolute;
-      width: 180px;
-      height: 180px;
-      background: linear-gradient(135deg, #0d6cff, #ef00b7);
-      filter: blur(55px);
-      opacity: .25;
-      right: -50px;
-      bottom: -40px;
-      z-index: -1;
-    }
-
-    .section {
-      padding: 88px 0;
-    }
-
-    .section.alt {
-      background: var(--bg);
-    }
-
-    .eyebrow {
-      color: #145cff;
-      font-weight: 900;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 25px;
-      margin-bottom: 38px;
-    }
-
-    .section h2 {
-      font-size: clamp(32px, 4vw, 50px);
-      line-height: 1.05;
-      letter-spacing: -2px;
-      margin-top: 8px;
-    }
-
-    .section-head p {
-      max-width: 510px;
-      color: var(--muted);
-    }
-
-    /* PRODUCTS GRID */
-    .products {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 10px 30px rgba(12, 31, 83, .07);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      position: relative;
-      cursor: pointer;
-    }
-
-    .card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 45px rgba(11, 28, 79, .14);
-      border-color: #cbd8ff;
-    }
-
-    .card-img {
-      height: 245px;
-      background: #eef2ff;
-      overflow: hidden;
-    }
-
-    .card-img img {
-      height: 100%;
-      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .card:hover .card-img img {
-      transform: scale(1.05);
-    }
-
-    .card-body {
-      padding: 20px;
-    }
-
-    .tag {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      color: #1552db;
-      background: #edf3ff;
-      border-radius: 999px;
-      padding: 5px 9px;
-      margin-bottom: 9px;
-    }
-
-    .card h3 {
-      font-size: 20px;
-      margin-bottom: 6px;
-    }
-
-    .card p {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    .card-link {
-      display: inline-block;
-      margin-top: 13px;
-      font-size: 13px;
-      font-weight: 900;
-      color: #0c4dff;
-      transition: transform 0.2s;
-    }
-
-    .card:hover .card-link {
-      transform: translateX(4px);
-    }
-
-    /* FEATURES GRID */
-    .features {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
-    .feature {
-      padding: 25px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: #fff;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      position: relative;
-    }
-
-    .feature:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(11, 28, 79, .1);
-      border-color: #cbd8ff;
-    }
-
-    .feature h3 {
-      font-size: 17px;
-      margin-bottom: 5px;
-    }
-
-    .feature p {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    /* PROJECTS GALLERY */
-    .projects {
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 20px;
-    }
-
-    .project-big,
-    .project-small {
-      position: relative;
-      overflow: hidden;
-      border-radius: 22px;
-      min-height: 560px;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .project-small {
-      min-height: 270px;
-    }
-
-    .project-stack {
-      display: grid;
-      gap: 20px;
-    }
-
-    .project-big img,
-    .project-small img {
-      height: 100%;
-      transition: transform 0.5s ease;
-    }
-
-    .project-big:hover img,
-    .project-small:hover img {
-      transform: scale(1.05);
-    }
-
-    .project-big:hover,
-    .project-small:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 25px 60px rgba(7, 19, 63, .3);
-    }
-
-    .project-label {
-      position: absolute;
-      left: 18px;
-      right: 18px;
-      bottom: 18px;
-      padding: 16px 18px;
-      border-radius: 15px;
-      background: rgba(4, 12, 38, .75);
-      backdrop-filter: blur(10px);
-      color: #fff;
-    }
-
-    .project-label strong {
-      display: block;
-      font-size: 18px;
-    }
-
-    .project-label span {
-      font-size: 12px;
-      color: #d9e1ff;
-    }
-
-    .cta {
-      padding: 65px 0;
-    }
-
-    .cta-box {
-      background: linear-gradient(120deg, #07133f, #0d2b7a 60%, #116dff);
-      color: #fff;
-      border-radius: 28px;
-      padding: 50px;
-      display: flex;
-      justify-content: space-between;
-      gap: 35px;
-      align-items: center;
-      overflow: hidden;
-      position: relative;
-      box-shadow: 0 25px 70px rgba(7, 19, 63, .25);
-    }
-
-    .cta-box:after {
-      content: "";
-      position: absolute;
-      width: 300px;
-      height: 300px;
-      right: -90px;
-      top: -110px;
-      background: linear-gradient(135deg, #ff00b7, #00c8ff);
-      filter: blur(70px);
-      opacity: .25;
-    }
-
-    .cta h2 {
-      font-size: clamp(30px, 4vw, 48px);
-      line-height: 1.05;
-      letter-spacing: -1.5px;
-    }
-
-    .cta p {
-      color: #cbd8ff;
-      margin-top: 10px;
-      max-width: 600px;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
-    }
-
-    .contact-card {
-      padding: 28px;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      background: #fff;
-      box-shadow: 0 10px 30px rgba(12, 31, 83, .05);
-    }
-
-    .contact-item {
-      display: flex;
-      gap: 15px;
-      padding: 15px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .contact-item:last-child {
-      border-bottom: 0;
-    }
-
-    .contact-item .icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: #edf3ff;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .contact-item .icon svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .contact-item b {
-      display: block;
-    }
-
-    .contact-item span {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    form {
-      display: grid;
-      gap: 13px;
-    }
-
-    input,
-    textarea,
-    select {
-      width: 100%;
-      padding: 14px 15px;
-      border: 1px solid #dce2f0;
-      border-radius: 11px;
-      font: inherit;
-      outline: none;
-      transition: 0.2s;
-    }
-
-    input:focus,
-    textarea:focus,
-    select:focus {
-      border-color: #4480ff;
-      box-shadow: 0 0 0 3px rgba(68, 128, 255, .12);
-    }
-
-    textarea {
-      min-height: 125px;
-      resize: vertical;
-    }
-
-    footer {
-      background: #050c26;
-      color: #dbe3ff;
-      padding: 50px 0 25px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 40px;
-    }
-
-    footer .brand {
-      color: #fff;
-    }
-
-    footer p,
-    footer a {
-      font-size: 13px;
-      color: #9ba9d0;
-    }
-
-    footer h4 {
-      color: #fff;
-      margin-bottom: 12px;
-    }
-
-    .footer-bottom {
-      border-top: 1px solid rgba(255, 255, 255, .1);
-      margin-top: 35px;
-      padding-top: 20px;
-      font-size: 12px;
-      color: #8795ba;
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-    }
-
-    /* Floating WhatsApp Button */
-    .floating-whatsapp {
-      position: fixed;
-      bottom: 25px;
-      right: 25px;
-      z-index: 99;
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background: #25d366;
-      display: grid;
-      place-items: center;
-      font-size: 28px;
-      color: #fff;
-      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
-      cursor: pointer;
-      transition: transform 0.25s;
-    }
-
-    .floating-whatsapp:hover {
-      transform: scale(1.1);
-    }
-
-    @media(max-width:900px) {
-      .menu {
-        display: inline-flex !important;
-      }
-
-      .navlinks {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: #ffffff;
-        padding: 20px 6% 25px;
-        flex-direction: column;
-        gap: 14px;
-        align-items: stretch;
-        box-shadow: 0 20px 40px rgba(7, 19, 63, 0.12);
-        border-bottom: 2px solid #e4e8f5;
-        z-index: 999;
-      }
-
-      .navlinks.active {
-        display: flex !important;
-      }
-
-      .navlinks a {
-        font-size: 16px;
-        font-weight: 700;
-        color: var(--navy);
-        padding: 8px 0;
-        border-bottom: 1px solid #f0f3fa;
-        display: block;
-        width: 100%;
-      }
-
-      .navlinks a:hover {
-        color: var(--blue);
-      }
-
-      .navlinks .btn {
-        margin-top: 8px;
-        text-align: center;
-        width: 100%;
-        border-bottom: none;
-      }
-
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-media {
-        max-width: 700px;
-        margin: auto;
-      }
-
-      .products {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .features {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .projects {
-        grid-template-columns: 1fr;
-      }
-
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media(max-width:600px) {
-      .nav {
-        height: 68px;
-      }
-
-      .brand {
-        font-size: 25px;
-      }
-
-      h1 {
-        letter-spacing: -2.5px;
-      }
-
-      .hero {
-        padding: 50px 0 60px;
-      }
-
-      .section {
-        padding: 62px 0;
-      }
-
-      .section-head {
-        display: block;
-      }
-
-      .section-head p {
-        margin-top: 12px;
-      }
-
-      .products {
-        grid-template-columns: 1fr;
-      }
-
-      .features {
-        grid-template-columns: 1fr;
-      }
-
-      .cta-box {
-        padding: 32px 24px;
-        display: block;
-      }
-
-      .cta .btn {
-        margin-top: 22px;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-bottom {
-        display: block;
-      }
-
-      .footer-bottom span {
-        display: block;
-        margin-top: 7px;
-      }
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="LUMOORA DISPLAY designs, manufactures and installs custom indoor and outdoor LED display screens in Ahmedabad, Gujarat, with service across India.">
+<meta name="theme-color" content="#092543"><meta property="og:title" content="LUMOORA DISPLAY | LED Screen Manufacturer">
+<meta property="og:description" content="Custom indoor and outdoor LED displays, pole mount screens, retail signage and LED vans from Ahmedabad.">
+<title>LUMOORA DISPLAY | LED Screen Manufacturer in Ahmedabad, Gujarat</title>
+<style>
+:root{color-scheme:light;--navy:#07182d;--navy2:#102a49;--blue:#087cf0;--cyan:#15c5d5;--gold:#d7ff45;--ink:#15263b;--muted:#62748a;--line:#dce7f0;--pale:#f3f8fc;--white:#fff;--shadow:0 20px 55px #0925431c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--white);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:hover{text-decoration:none}img{max-width:100%}.wrap{width:min(1200px,91%);margin-inline:auto}.topbar{background:#06213a;color:#d7e7f3;font-size:.9rem}.topbar .wrap{min-height:39px;display:flex;align-items:center;justify-content:space-between;gap:12px}.topbar a:hover{color:var(--gold)}header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 16px #06213a0b}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{display:inline-flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.06em;color:var(--navy);font-size:1.35rem;white-space:nowrap}.logo-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--cyan));color:white;font-weight:950;letter-spacing:-.1em}.logo b{color:var(--blue)}.navlinks{display:flex;align-items:center;gap:clamp(14px,2.3vw,30px);font-weight:650;color:#29425a}.navlinks a:hover{color:var(--blue)}.nav-actions{display:flex;align-items:center;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 19px;border:1px solid var(--blue);border-radius:5px;background:var(--blue);color:#fff;font-weight:750;line-height:1.2;transition:transform .18s,background .18s}.btn:hover{background:#0567ac;transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--navy);border-color:#9cb5c9}.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}.hero .btn.outline{color:#fff;border-color:#ffffffb0;background:#ffffff18}.menu-toggle{display:none;border:1px solid var(--line);background:white;border-radius:5px;color:var(--navy);padding:9px 12px;font:inherit;font-weight:700}.hero{min-height:610px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#061d34f5 0%,#082744db 38%,#08274438 100%),linear-gradient(0deg,#0827445e,transparent 45%),url('projects/21900.webp') center 45%/cover no-repeat}.hero-inner{padding:95px 0 100px;max-width:760px}.eyebrow{margin:0 0 14px;color:var(--gold);font-size:.9rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.hero h1{max-width:18ch;margin:0;font-size:clamp(2.8rem,6.3vw,5.5rem);line-height:.99;letter-spacing:-.065em}.hero h1 span{color:#78d2f2}.hero-copy{max-width:55ch;margin:24px 0 0;color:#e4eff7;font-size:1.15rem}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.trust-row{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px;color:#e8f3fa;font-weight:650}.trust-row span:before{content:'✓';color:var(--gold);font-weight:900;margin-right:8px}.intro-strip{background:var(--navy);color:white}.intro-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:18px 0;text-align:center;font-weight:700}.intro-strip span+span{border-left:1px solid #ffffff35}.section{padding:86px 0}.section.alt{background:var(--pale)}.section-head{max-width:760px;margin-bottom:36px}.section-head.center{text-align:center;margin-inline:auto}.section-head p:not(.eyebrow){color:var(--muted);margin:0}.eyebrow.blue{color:var(--blue)}h2{color:var(--navy);font-size:clamp(2.2rem,4.5vw,3.6rem);line-height:1.08;letter-spacing:-.05em;margin:0 0 16px}h3{color:var(--navy);font-size:1.32rem;line-height:1.25;margin:0 0 10px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,90px);align-items:center}.about-photo{position:relative;min-height:440px;border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.about-note{position:absolute;left:18px;bottom:18px;padding:13px 16px;background:#fff;color:var(--navy);border-left:4px solid var(--gold);font-weight:750}.about-copy p{color:var(--muted)}.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.pill{padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--navy);font-size:.92rem;font-weight:650;background:white}.mv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.mv-card,.solution-card,.why-card{padding:25px;border:1px solid var(--line);border-radius:8px;background:white}.mv-card .icon,.why-card .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#e8f6fd;color:var(--blue);font-weight:900;font-size:1.15rem;margin-bottom:16px}.mv-card p,.solution-card p,.why-card p{color:var(--muted);margin:0}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.solution-card{padding:0;overflow:hidden;box-shadow:0 6px 24px #0925430a;transition:transform .2s,box-shadow .2s}.solution-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.solution-card .photo{aspect-ratio:16/10;background:#e7eef5}.solution-card .photo img{width:100%;height:100%;object-fit:cover}.solution-copy{padding:20px}.solution-copy p{min-height:52px}.text-link{display:inline-block;margin-top:14px;color:var(--blue);font-weight:800}.text-link:hover{text-decoration:underline}.application-band{background:linear-gradient(120deg,var(--navy),#0b4777);color:white}.application-band h2{color:white}.applications{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.application{padding:20px;border:1px solid #ffffff30;border-radius:7px;background:#ffffff0b}.application strong{display:block;color:var(--gold);font-size:1.05rem;margin-bottom:5px}.application span{color:#dceaf4}.features-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.why-card{box-shadow:0 6px 20px #09254308}.why-card .icon{border-radius:9px}.project-tools{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:0 auto 28px}.filter-btn{border:1px solid #c8d6e2;background:white;color:var(--navy);border-radius:999px;padding:9px 15px;font:inherit;font-weight:700;cursor:pointer}.filter-btn[aria-pressed="true"],.filter-btn:hover{background:var(--navy);border-color:var(--navy);color:white}.project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.project-card{overflow:hidden;margin:0;border:1px solid var(--line);border-radius:7px;background:white;box-shadow:0 5px 18px #0925430a}.project-card[hidden]{display:none}.project-image{display:block;aspect-ratio:4/3;background:#e8eef4;overflow:hidden}.project-image img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.project-image:hover img{transform:scale(1.04)}.project-card figcaption{padding:13px 14px 16px;display:grid;gap:7px}.project-card figcaption strong{color:var(--navy);font-size:.98rem;line-height:1.35}.tag{width:max-content;padding:2px 8px;border-radius:999px;background:#e8f6fd;color:#056eae;font-size:.78rem;font-weight:750}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{position:relative;padding:24px;border-top:3px solid var(--blue);background:#fff}.step-no{color:var(--blue);font-size:.9rem;font-weight:900;letter-spacing:.12em}.step p{margin:0;color:var(--muted)}.contact-section{background:#f4f8fb}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}.contact-details{display:grid;gap:14px;margin-top:26px}.contact-item{display:flex;gap:13px;align-items:flex-start}.contact-item b{display:block;color:var(--navy)}.contact-item a{color:var(--blue);font-weight:700}.contact-form{padding:28px;border:1px solid var(--line);border-radius:8px;background:white;box-shadow:var(--shadow);display:grid;gap:14px}.contact-form label{display:grid;gap:6px;color:var(--navy);font-weight:700}.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px;border:1px solid #c6d3df;border-radius:4px;background:#fff;color:var(--ink);font:inherit}.contact-form textarea{resize:vertical}.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:2px solid #73c8ee;outline-offset:1px}.contact-form .hint{margin:0;color:var(--muted);font-size:.9rem}footer{background:#061d34;color:#d4e2ed;padding:25px 0}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.footer-links{display:flex;flex-wrap:wrap;gap:18px}.footer-links a:hover{color:var(--gold)}
+@media(max-width:980px){.navlinks{gap:14px;font-size:.94rem}.nav-actions .outline{display:none}.product-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:repeat(3,1fr)}.features-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.topbar .wrap{justify-content:center}.topbar .location{display:none}.nav{min-height:68px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;left:0;right:0;top:100%;padding:16px 4.5% 20px;background:white;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #09254312;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:8px 0}.hero{min-height:560px;background-position:58% center}.hero-inner{padding:78px 0}.intro-strip .wrap{grid-template-columns:repeat(2,1fr)}.intro-strip span+span{border-left:0}.intro-strip span:nth-child(even){border-left:1px solid #ffffff35}.section{padding:64px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.about-photo{min-height:320px}.mv-grid{grid-template-columns:1fr}.applications{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.steps-grid{grid-template-columns:1fr}}
+@media(max-width:440px){.nav-actions .btn{padding:9px 12px;font-size:.92rem}.logo{font-size:1.12rem}.logo-mark{width:36px;height:36px}.product-grid,.features-grid{grid-template-columns:1fr}.applications{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.project-image{aspect-ratio:16/10}.trust-row{gap:12px;font-size:.92rem}.hero h1{font-size:3.2rem}}
+/* Refreshed LUMOORA DISPLAY identity: crisp pixel-display mark, electric cyan and lime */
+.logo-mark{width:46px;height:46px;border-radius:13px;background:linear-gradient(145deg,#087cf0 0%,#15c5d5 72%,#d7ff45 145%);box-shadow:0 8px 20px #087cf033;letter-spacing:0}
+.brand-logo{display:block;width:clamp(155px,17vw,205px);height:auto;background:#fff;border-radius:4px}
+.brand-icon{display:block;width:29px;height:29px;filter:drop-shadow(0 1px 1px #04233a55)}
+.logo{gap:12px;letter-spacing:.035em}
+.logo b{color:var(--blue)}
+header{box-shadow:0 8px 28px #07182d0b}
+.topbar{background:linear-gradient(100deg,#061629,#0d3150);color:#d9eff7}
+.btn{border:0;border-radius:9px;background:linear-gradient(110deg,#087cf0,#12b9d4);box-shadow:0 8px 18px #087cf02b}
+.btn:hover{background:linear-gradient(110deg,#0669d0,#0da4c1);box-shadow:0 10px 24px #087cf045}
+.btn.outline{border:1px solid #b7ccdc;background:#ffffff;color:var(--navy);box-shadow:none}
+.btn.gold{background:var(--gold);color:#10233a;box-shadow:0 8px 20px #d7ff4533}
+.hero{position:relative;isolation:isolate;overflow:hidden;background-image:linear-gradient(90deg,#061629f5 0%,#07182de8 42%,#0a4565a6 100%),linear-gradient(0deg,#0616299c,transparent 55%),var(--slide-image,url('projects/37189.webp'));background-position:center,center,57% 48%;background-size:cover;transition:background-position .35s ease}
+.hero:after{position:absolute;z-index:-1;content:"";width:34rem;height:34rem;right:-7rem;top:-11rem;border-radius:50%;background:#15c5d52b;filter:blur(70px);pointer-events:none}
+.hero-slide-controls{display:flex;align-items:center;justify-content:center;gap:10px;margin:0}
+.hero-slide-controls button{width:10px;height:10px;padding:0;border:0;border-radius:999px;background:#ffffff8a;cursor:pointer;transition:width .2s,background .2s}
+.hero-slide-controls button[aria-pressed="true"]{width:30px;background:var(--gold)}
+.hero-slide-controls button:focus-visible{outline:2px solid white;outline-offset:3px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero h1 span{color:#39d6e3}
+.eyebrow{color:var(--gold)}
+.intro-strip{background:linear-gradient(110deg,#07182d,#103655)}
+.section.alt,.contact-section{background:linear-gradient(180deg,#f3f8fc,#edf5fa)}
+.about-photo,.mv-card,.solution-card,.why-card,.project-card,.contact-form{border-radius:14px}
+.mv-card,.why-card{box-shadow:0 12px 34px #0b2b4610}
+.mv-card .icon,.why-card .icon{background:linear-gradient(145deg,#e3f8fc,#eaf2ff);color:#087cf0}
+.solution-card{box-shadow:0 12px 30px #0b2b4612}
+.solution-card .photo{background:#e6f2f8}
+.text-link,.contact-item a{color:#0875d7}
+.application-band{background:radial-gradient(circle at 82% 10%,#106194 0,transparent 35%),linear-gradient(120deg,#07182d,#0b3658)}
+.application{border-radius:12px;background:#ffffff0c}
+.filter-btn{border-radius:999px;transition:all .18s ease}
+.filter-btn[aria-pressed="true"],.filter-btn:hover{background:linear-gradient(110deg,#087cf0,#12b9d4);border-color:transparent;color:white}
+.project-card{box-shadow:0 10px 28px #09254312}
+.project-image img{transition:transform .4s ease,filter .4s ease}
+.project-image:hover img{filter:saturate(1.12)}
+.step{border-top:0;border-radius:12px;box-shadow:0 10px 30px #09254310}
+.step-no{color:#087cf0}
+.contact-form{box-shadow:0 20px 55px #09254316}
+footer{background:linear-gradient(105deg,#061629,#0c2e4b)}
+@media(max-width:720px){.hero{background-position:center,center,62% center}.logo-mark{width:42px;height:42px}}
+@media(max-width:440px){.nav{gap:10px}.logo{gap:8px;font-size:1rem}.brand-logo{width:clamp(126px,38vw,155px)}.logo-mark{width:38px;height:38px}.brand-icon{width:25px;height:25px}.nav-actions .btn{padding:8px 9px;font-size:.83rem;min-height:42px}.menu-toggle{padding:8px 9px}}
+.hero{height:clamp(390px,58vw,720px);min-height:0;display:block;background-image:linear-gradient(180deg,#06162908 58%,#06162955 100%),var(--slide-image,url('projects/37189.webp'));background-position:center,center;background-size:cover}
+.hero:after{display:none}
+.hero .wrap,.hero-inner{position:absolute;inset:auto 0 18px;width:100%;max-width:none;padding:0;transform:none}
+.hero-slide-controls{justify-content:center}
+@media(max-width:720px){.hero{height:clamp(330px,92vw,500px);background-position:center,62% center}.hero .wrap,.hero-inner{bottom:14px}}
+
+/* Lumoora's existing multicolour brand mark, displayed at its natural wide proportion. */
+.brand-logo{width:clamp(140px,18vw,215px);height:58px;object-fit:cover;object-position:center;background:#fff}
+.about-copy h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.13;letter-spacing:-.04em;color:var(--navy);margin:12px 0 18px}
+.contact-item a{display:block}
+@media(max-width:440px){.brand-logo{width:132px;height:35px}.nav-actions .outline{display:none}}
+
+.latest-project .project-image{aspect-ratio:4/3}
+.latest-project .project-image img{object-fit:contain;background:#e8eef4}
+.original-project .project-image{aspect-ratio:3/4}
+.original-project .project-image img{object-fit:contain;background:#e8eef4}
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.video-card{margin:0;background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 28px #09254312}
+.video-card video{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:#07192b}
+.video-copy{padding:16px}.video-copy h3{font-size:1.05rem;line-height:1.35;margin:8px 0 0;color:var(--navy)}
+@media(max-width:860px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.video-grid{grid-template-columns:1fr}}
+</style>
 </head>
-
 <body>
-  <header>
-    <div class="container nav">
-      <a href="#home" class="brand">LUM<span class="oo">OO</span>RA</a>
-      <nav class="navlinks">
-        <a href="#home">Home</a><a href="#products">Products</a><a href="#solutions">Solutions</a><a
-          href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a>
-        <a class="btn btn-primary" href="tel:+918160470897">Call Now</a>
-      </nav>
-      <button class="menu" aria-label="Toggle navigation menu" onclick="toggleMenu()" id="menuBtn">
-        <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-        </svg>
-      </button>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <span class="kicker">LED SCREEN MANUFACTURING COMPANY</span>
-          <h2>Brighter Displays.<span class="gradient">Bigger Impact.</span></h2>
-          <p>Premium LED display solutions designed, manufactured and installed for advertising, branding, events,
-            retail, corporate spaces and high-impact outdoor visibility.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#products">Explore Products</a>
-            <a class="btn btn-light" href="#contact">Get a Quote</a>
-          </div>
-          <div class="stats">
-            <div class="stat"><strong>Indoor</strong><span>High-resolution displays</span></div>
-            <div class="stat"><strong>Outdoor</strong><span>Day & night visibility</span></div>
-            <div class="stat"><strong>Custom</strong><span>Made for your application</span></div>
-          </div>
-        </div>
-        <div class="hero-media">
-          <div class="hero-card">
-            <img src="assets/curve-led-installation.png" alt="LUMOORA curved LED screen installation">
-          </div>
-          <div class="glow"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="products">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">Our Products</div>
-            <h2>LED solutions for every need.</h2>
-          </div>
-          <p>From compact indoor displays to large-format outdoor advertising screens, LUMOORA delivers professional
-            display systems for real-world applications.</p>
-        </div>
-        <div class="products">
-          <article class="card">
-            <div class="card-img"><img src="assets/product-indoor-catalogue.jpg" alt="Indoor LED screen"></div>
-            <div class="card-body"><span class="tag">INDOOR</span>
-              <h3>Indoor LED Screen</h3>
-              <p>High-resolution, seamless visuals for showrooms, offices, auditoriums, events and indoor advertising.
-              </p><a class="card-link" href="#contact">Request specification</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-img"><img src="assets/outdoor-pole-led-installation.jpg" alt="Outdoor LED screen"></div>
-            <div class="card-body"><span class="tag">OUTDOOR</span>
-              <h3>Outdoor LED Screen</h3>
-              <p>High-brightness displays built for strong daylight visibility and demanding outdoor environments.</p><a
-                class="card-link" href="#contact">Request specification</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-img"><img src="assets/product-led-wall-catalogue.jpg" alt="Rental LED screen"></div>
-            <div class="card-body"><span class="tag">RENTAL & EVENTS</span>
-              <h3>Rental LED Screen</h3>
-              <p>Flexible display solutions for exhibitions, stages, launches, weddings, concerts and temporary events.
-              </p><a class="card-link" href="#contact">Request specification</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-img"><img src="assets/curved-corner-led-installation.jpg" alt="Curved LED screen"></div>
-            <div class="card-body"><span class="tag">IMMERSIVE</span>
-              <h3>Curved LED Screen</h3>
-              <p>Curved and creative formats that turn architectural spaces into immersive visual experiences.</p><a
-                class="card-link" href="#contact">Request specification</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-img"><img src="assets/indoor-wall-installation.jpg" alt="Wall mount LED screen"></div>
-            <div class="card-body"><span class="tag">WALL MOUNT</span>
-              <h3>Wall Mount LED</h3>
-              <p>Clean, premium installations for branding, retail, reception areas, showrooms and commercial spaces.
-              </p><a class="card-link" href="#contact">Request specification</a>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-img"><img src="assets/pole-mount-night-installation.jpg"
-                alt="Pole mount LED advertising screen"></div>
-            <div class="card-body"><span class="tag">ADVERTISING</span>
-              <h3>Pole Mount LED Screen</h3>
-              <p>High-impact roadside and commercial advertising screens designed for maximum attention and visibility.
-              </p><a class="card-link" href="#contact">Request specification</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt" id="solutions">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">Why LUMOORA</div>
-            <h2>Built for visibility. Designed for impact.</h2>
-          </div>
-          <p>Every display solution is planned around brightness, reliability, visual quality, installation requirements
-            and the customer's actual use case.</p>
-        </div>
-        <div class="features">
-          <div class="feature">
-            <h3>High Brightness</h3>
-            <p>Crystal-clear visuals engineered for strong visibility across indoor and outdoor applications.</p>
-          </div>
-          <div class="feature">
-            <h3>Energy Efficient</h3>
-            <p>Performance-focused systems designed to deliver strong display output with efficient operation.</p>
-          </div>
-          <div class="feature">
-            <h3>Seamless Display</h3>
-            <p>Professional cabinet and module integration for a clean, continuous visual experience.</p>
-          </div>
-          <div class="feature">
-            <h3>Custom Solutions</h3>
-            <p>Custom sizes, structures and formats to match your location, application and branding needs.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">Installation Gallery</div>
-            <h2>Displays that stand out.</h2>
-          </div>
-          <p>A selection of LED display applications represented by your supplied installation images.</p>
-        </div>
-        <div class="projects">
-          <a class="project-big" href="#contact"><img src="assets/pole-mount-temple-installation.png"
-              alt="Pole mount LED installation">
-            <div class="project-label"><strong>Pole Mount Advertising</strong><span>Roadside, commercial &
-                high-visibility locations</span></div>
-          </a>
-          <div class="project-stack">
-            <a class="project-small" href="#contact"><img src="assets/wall-mount-commercial-installation.jpg"
-                alt="Wall mount LED installation">
-              <div class="project-label"><strong>Wall Mount Display</strong><span>Retail & commercial branding</span>
-              </div>
-            </a>
-            <a class="project-small" href="#contact"><img src="assets/pole-mount-roadside-installation.png"
-                alt="Outdoor LED advertising">
-              <div class="project-label"><strong>Outdoor Advertising</strong><span>Day & night visual
-                  communication</span></div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container">
-        <div class="cta-box">
-          <div>
-            <div class="eyebrow" style="color:#72d9ff">LET'S BRIGHTEN YOUR BRAND</div>
-            <h2>Ready for your next LED display?</h2>
-            <p>Tell us your screen size, location and application. We can help you choose the right display solution.
-            </p>
-          </div><a class="btn btn-light"
-            href="https://wa.me/918160470897?text=Hello%20LUMOORA,%20I%20need%20an%20LED%20screen%20quotation."
-            target="_blank" rel="noopener">WhatsApp Us</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt" id="about">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">About LUMOORA</div>
-            <h2>Professional LED display manufacturing.</h2>
-          </div>
-          <p>LUMOORA focuses on LED screen manufacturing, custom display solutions and installation support for
-            businesses, advertisers, events and commercial spaces.</p>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-card">
-            <div class="contact-item">
-              <div><b>Premium Quality</b><span>Display solutions focused on picture quality, durability and professional
-                  finish.</span></div>
-            </div>
-            <div class="contact-item">
-              <div><b>Custom Engineering</b><span>Screen formats and structures planned around the installation
-                  environment.</span></div>
-            </div>
-            <div class="contact-item">
-              <div><b>Installation Support</b><span>From product selection to installation-ready solutions for your
-                  project.</span></div>
-            </div>
-          </div>
-          <div class="contact-card">
-            <h3 style="font-size:25px;margin-bottom:8px">What we supply</h3>
-            <p style="color:var(--muted);margin-bottom:18px">Indoor LED, Outdoor LED, Curved LED, Pole Mount LED, Wall
-              Mount LED, Rental LED, Mobile LED, Custom Displays</p>
-            <a class="btn btn-primary" href="#contact">Discuss Your Project</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="eyebrow">Contact</div>
-            <h2>Let's build your display.</h2>
-          </div>
-          <p>Share your requirement and our team can get back to you with a suitable LED display solution.</p>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-card">
-            <div class="contact-item">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                  <g id="SVGRepo_iconCarrier">
-                    <path fill-rule="evenodd" clip-rule="evenodd"
-                      d="M17.3545 22.2323C15.3344 21.7262 11.1989 20.2993 7.44976 16.5502C3.70065 12.8011 2.2738 8.66559 1.76767 6.6455C1.47681 5.48459 2.00058 4.36434 2.88869 3.72997L5.21694 2.06693C6.57922 1.09388 8.47432 1.42407 9.42724 2.80051L10.893 4.91776C11.5152 5.8165 11.3006 7.0483 10.4111 7.68365L9.24234 8.51849C9.41923 9.1951 9.96939 10.5846 11.6924 12.3076C13.4154 14.0306 14.8049 14.5807 15.4815 14.7576L16.3163 13.5888C16.9517 12.6994 18.1835 12.4847 19.0822 13.1069L21.1995 14.5727C22.5759 15.5257 22.9061 17.4207 21.933 18.783L20.27 21.1113C19.6356 21.9994 18.5154 22.5232 17.3545 22.2323ZM8.86397 15.136C12.2734 18.5454 16.0358 19.8401 17.8405 20.2923C18.1043 20.3583 18.4232 20.2558 18.6425 19.9488L20.3056 17.6205C20.6299 17.1665 20.5199 16.5348 20.061 16.2171L17.9438 14.7513L17.0479 16.0056C16.6818 16.5182 16.0047 16.9202 15.2163 16.7501C14.2323 16.5378 12.4133 15.8569 10.2782 13.7218C8.1431 11.5867 7.46219 9.7677 7.24987 8.7837C7.07977 7.9953 7.48181 7.31821 7.99439 6.95208L9.24864 6.05618L7.78285 3.93893C7.46521 3.48011 6.83351 3.37005 6.37942 3.6944L4.05117 5.35744C3.74413 5.57675 3.64162 5.89565 3.70771 6.15943C4.15989 7.96418 5.45459 11.7266 8.86397 15.136Z"
-                      fill="#0F0F0F"></path>
-                  </g>
-                </svg></div>
-              <div><b>Call</b><span><a href="tel:+918160470897">8160470897</a></span></div>
-            </div>
-            <div class="contact-item">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                  <g id="SVGRepo_iconCarrier">
-                    <path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke="#000000"
-                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-                    <rect x="3" y="5" width="18" height="14" rx="2" stroke="#000000" stroke-width="2"
-                      stroke-linecap="round"></rect>
-                  </g>
-                </svg></div>
-              <div><b>Email</b><span><a href="mailto:amar@lumooradisplay.com">amar@lumooradisplay.com</a></span></div>
-            </div>
-            <div class="contact-item">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                  <g id="SVGRepo_iconCarrier">
-                    <path
-                      d="M12 21C15.5 17.4 19 14.1764 19 10.2C19 6.22355 15.866 3 12 3C8.13401 3 5 6.22355 5 10.2C5 14.1764 8.5 17.4 12 21Z"
-                      stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </g>
-                </svg></div>
-              <div><b>Location</b><span>LED SURAT, Gujarat, India</span></div>
-            </div>
-          </div>
-          <div class="contact-card">
-            <form onsubmit="sendWhatsApp(event)">
-              <input id="name" required placeholder="Your Name">
-              <input id="phone" required placeholder="Mobile Number">
-              <select id="product">
-                <option value="">Select Product</option>
-                <option>Indoor LED Screen</option>
-                <option>Outdoor LED Screen</option>
-                <option>Pole Mount LED Screen</option>
-                <option>Wall Mount LED Screen</option>
-                <option>Curved LED Screen</option>
-                <option>Rental LED Screen</option>
-                <option>Custom LED Display</option>
-              </select>
-              <textarea id="message" placeholder="Tell us screen size, location or requirement"></textarea>
-              <button class="btn btn-primary" type="submit">Send Requirement on WhatsApp <svg width="15px" height="15px"
-                  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-                  <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-                  <g id="SVGRepo_iconCarrier">
-                    <path d="M8 10.5H16" stroke="#f7f7f7" stroke-width="1.5" stroke-linecap="round"></path>
-                    <path d="M8 14H13.5" stroke="#f7f7f7" stroke-width="1.5" stroke-linecap="round"></path>
-                    <path
-                      d="M17 3.33782C15.5291 2.48697 13.8214 2 12 2C6.47715 2 2 6.47715 2 12C2 13.5997 2.37562 15.1116 3.04346 16.4525C3.22094 16.8088 3.28001 17.2161 3.17712 17.6006L2.58151 19.8267C2.32295 20.793 3.20701 21.677 4.17335 21.4185L6.39939 20.8229C6.78393 20.72 7.19121 20.7791 7.54753 20.9565C8.88837 21.6244 10.4003 22 12 22C17.5228 22 22 17.5228 22 12C22 10.1786 21.513 8.47087 20.6622 7"
-                      stroke="#f7f7f7" stroke-width="1.5" stroke-linecap="round"></path>
-                  </g>
-                </svg></button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="brand">LUM<span class="oo">OO</span>RA</div>
-          <p style="margin-top:13px;max-width:420px">Brighter Displays. Bigger Impact. LED screen manufacturing and
-            display solutions for modern advertising, branding and visual communication.</p>
-        </div>
-        <div>
-          <h4>Products</h4>
-          <p><a href="#products">Indoor LED</a></p>
-          <p><a href="#products">Outdoor LED</a></p>
-          <p><a href="#products">Curved LED</a></p>
-          <p><a href="#products">Pole Mount LED</a></p>
-        </div>
-        <div>
-          <h4>Quick Links</h4>
-          <p><a href="#about">About</a></p>
-          <p><a href="#projects">Projects</a></p>
-          <p><a href="#contact">Contact</a></p>
-          <p><a href="tel:+918160470897">Call 8160470897</a></p>
-        </div>
-      </div>
-      <div class="footer-bottom"><span>Â© <span id="year"></span> LUMOORA DISPLAY. All rights
-          reserved.</span><span>Brighter Displays. Bigger Impact.</span></div>
-    </div>
-  </footer>
-
-  <!-- Floating WhatsApp Action -->
-  <a class="floating-whatsapp"
-    href="https://wa.me/918160470897?text=Hello%20LUMOORA,%20I%20have%20an%20inquiry%20regarding%20LED%20screens."
-    target="_blank" rel="noopener" title="Chat on WhatsApp"><svg viewBox="0 0 32 32" fill="none"
-      xmlns="http://www.w3.org/2000/svg">
-      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
-      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
-      <g id="SVGRepo_iconCarrier">
-        <path fill-rule="evenodd" clip-rule="evenodd"
-          d="M16 31C23.732 31 30 24.732 30 17C30 9.26801 23.732 3 16 3C8.26801 3 2 9.26801 2 17C2 19.5109 2.661 21.8674 3.81847 23.905L2 31L9.31486 29.3038C11.3014 30.3854 13.5789 31 16 31ZM16 28.8462C22.5425 28.8462 27.8462 23.5425 27.8462 17C27.8462 10.4576 22.5425 5.15385 16 5.15385C9.45755 5.15385 4.15385 10.4576 4.15385 17C4.15385 19.5261 4.9445 21.8675 6.29184 23.7902L5.23077 27.7692L9.27993 26.7569C11.1894 28.0746 13.5046 28.8462 16 28.8462Z"
-          fill="#BFC8D0"></path>
-        <path
-          d="M28 16C28 22.6274 22.6274 28 16 28C13.4722 28 11.1269 27.2184 9.19266 25.8837L5.09091 26.9091L6.16576 22.8784C4.80092 20.9307 4 18.5589 4 16C4 9.37258 9.37258 4 16 4C22.6274 4 28 9.37258 28 16Z"
-          fill="url(#paint0_linear_87_7264)"></path>
-        <path fill-rule="evenodd" clip-rule="evenodd"
-          d="M16 30C23.732 30 30 23.732 30 16C30 8.26801 23.732 2 16 2C8.26801 2 2 8.26801 2 16C2 18.5109 2.661 20.8674 3.81847 22.905L2 30L9.31486 28.3038C11.3014 29.3854 13.5789 30 16 30ZM16 27.8462C22.5425 27.8462 27.8462 22.5425 27.8462 16C27.8462 9.45755 22.5425 4.15385 16 4.15385C9.45755 4.15385 4.15385 9.45755 4.15385 16C4.15385 18.5261 4.9445 20.8675 6.29184 22.7902L5.23077 26.7692L9.27993 25.7569C11.1894 27.0746 13.5046 27.8462 16 27.8462Z"
-          fill="white"></path>
-        <path
-          d="M12.5 9.49989C12.1672 8.83131 11.6565 8.8905 11.1407 8.8905C10.2188 8.8905 8.78125 9.99478 8.78125 12.05C8.78125 13.7343 9.52345 15.578 12.0244 18.3361C14.438 20.9979 17.6094 22.3748 20.2422 22.3279C22.875 22.2811 23.4167 20.0154 23.4167 19.2503C23.4167 18.9112 23.2062 18.742 23.0613 18.696C22.1641 18.2654 20.5093 17.4631 20.1328 17.3124C19.7563 17.1617 19.5597 17.3656 19.4375 17.4765C19.0961 17.8018 18.4193 18.7608 18.1875 18.9765C17.9558 19.1922 17.6103 19.083 17.4665 19.0015C16.9374 18.7892 15.5029 18.1511 14.3595 17.0426C12.9453 15.6718 12.8623 15.2001 12.5959 14.7803C12.3828 14.4444 12.5392 14.2384 12.6172 14.1483C12.9219 13.7968 13.3426 13.254 13.5313 12.9843C13.7199 12.7145 13.5702 12.305 13.4803 12.05C13.0938 10.953 12.7663 10.0347 12.5 9.49989Z"
-          fill="white"></path>
-        <defs>
-          <linearGradient id="paint0_linear_87_7264" x1="26.5" y1="7" x2="4" y2="28" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#5BD066"></stop>
-            <stop offset="1" stop-color="#27B43E"></stop>
-          </linearGradient>
-        </defs>
-      </g>
-    </svg></a>
-
-  <script>
-    function toggleMenu() {
-      const nav = document.querySelector('.navlinks');
-      const menuBtn = document.querySelector('.menu');
-      const icon = document.getElementById('menuIcon');
-      const isOpen = nav.classList.toggle('active');
-      if (menuBtn) menuBtn.classList.toggle('active', isOpen);
-      if (icon) {
-        if (isOpen) {
-          icon.innerHTML = '<path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>';
-        } else {
-          icon.innerHTML = '<path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>';
-        }
-      }
-    }
-
-    // Auto-close mobile menu on clicking any navigation link
-    document.querySelectorAll('.navlinks a').forEach(link => {
-      link.addEventListener('click', () => {
-        const nav = document.querySelector('.navlinks');
-        const menuBtn = document.querySelector('.menu');
-        const icon = document.getElementById('menuIcon');
-        if (nav) nav.classList.remove('active');
-        if (menuBtn) menuBtn.classList.remove('active');
-        if (icon) {
-          icon.innerHTML = '<path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>';
-        }
-      });
-    });
-
-    function sendWhatsApp(e) {
-      e.preventDefault();
-      const name = document.getElementById('name').value;
-      const phone = document.getElementById('phone').value;
-      const product = document.getElementById('product').value || 'LED Display';
-      const message = document.getElementById('message').value || 'Please share details and quotation.';
-      const text = `Hello LUMOORA, I am ${name}. Mobile: ${phone}. Requirement: ${product}. Details: ${message}`;
-      window.open('https://wa.me/918160470897?text=' + encodeURIComponent(text), '_blank');
-    }
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-</body>
-
-</html>
+<div class="topbar"><div class="wrap"><a href="tel:+919054973221">Call us: +91 90549 73221</a><a href="mailto:lumooradisplay@gmail.com">lumooradisplay@gmail.com</a><span class="location">Ahmedabad, Gujarat, India</span></div></div>
+<header><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="#home" aria-label="LUMOORA DISPLAY home"><img class="brand-logo" src="lumoora-logo.png" alt="LUMOORA DISPLAY — Brighter Displays. Bigger Impact."></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="navlinks" id="navlinks"><a href="#about">About Us</a><a href="#products">Products</a><a href="#projects">Our Projects</a><a href="#project-videos">Videos</a><a href="#approach">How We Work</a><a href="#contact">Contact</a></div><div class="nav-actions"><a class="btn outline" href="tel:+919054973221">Call Now</a><a class="btn" href="#contact">Get a Quote</a></div></nav></header>
+<main id="home">
+<section class="hero" id="home-hero" aria-label="LUMOORA DISPLAY product and project photo slideshow"><div class="wrap"><div class="hero-inner"><div class="hero-slide-controls" aria-label="Featured project photos"><button type="button" aria-label="Show project photo 1" aria-pressed="true"></button><button type="button" aria-label="Show project photo 2" aria-pressed="false"></button><button type="button" aria-label="Show project photo 3" aria-pressed="false"></button><button type="button" aria-label="Show project photo 4" aria-pressed="false"></button><span class="visually-hidden" id="slide-status" aria-live="polite">Project photo 1 of 4</span></div></div></div></section>
+<div class="intro-strip"><div class="wrap"><span>Indoor LED Screens</span><span>Outdoor LED Screens</span><span>Custom MS Cabinets</span><span>Ahmedabad · Service Across India</span></div></div>
+<section class="section" id="about"><div class="wrap"><div class="about-grid"><div class="about-photo"><img src="projects/37368.webp" alt="Team installing an outdoor LED screen with a hydraulic crane" loading="lazy"><div class="about-note">From screen manufacturing to on-site installation</div></div><div class="about-copy"><p class="eyebrow blue">Welcome to LUMOORA DISPLAY</p><h1>LED screen manufacturer in Ahmedabad.</h1><p>LUMOORA DISPLAY manufactures and installs indoor and outdoor LED display screens from Ahmedabad, Gujarat. We help businesses choose a screen format, size and pixel pitch that suits the viewing distance, location and content.</p><p>From storefront displays and roadside billboards to video walls and mobile LED vans, our team can support the project from initial planning to installation and setup.</p><div class="pill-row"><span class="pill">Custom screen sizes</span><span class="pill">Indoor &amp; outdoor</span><span class="pill">MS cabinet options</span><span class="pill">1-year warranty</span></div><a class="btn" href="#contact">Talk to Our Team</a></div></div>
+<div class="mv-grid"><article class="mv-card"><span class="icon" aria-hidden="true">01</span><h3>Our Mission</h3><p>Build LED displays that help businesses communicate clearly and make better use of their space.</p></article><article class="mv-card"><span class="icon" aria-hidden="true">02</span><h3>Our Vision</h3><p>Make dependable, well-planned LED display solutions accessible to businesses across India.</p></article><article class="mv-card"><span class="icon" aria-hidden="true">03</span><h3>Our Values</h3><p>Practical guidance, careful installation and responsive support at every project stage.</p></article></div></div></section>
+<section class="section alt" id="products"><div class="wrap"><div class="section-head center"><p class="eyebrow blue">Our Products</p><h2>Choose a display for your space.</h2><p>Explore common LED screen formats. Each project can be configured around your site and viewing needs.<br><strong>Common configurations:</strong> P1.5, P1.83, P2, P2.5 and P3 indoor; P2.5, P3, P4, P5 and P6.67 outdoor, selected to suit the viewing distance and installation.</p></div><div class="product-grid">
+<article class="solution-card"><div class="photo"><img src="projects/7289.webp" alt="Indoor LED video wall displaying high-resolution content" loading="lazy"></div><div class="solution-copy"><h3>Indoor LED Video Wall</h3><p>For showrooms, lobbies, auditoriums and conference spaces.</p><a class="text-link" data-product="Indoor LED Video Wall" href="#contact">Enquire about indoor screens</a></div></article>
+<article class="solution-card"><div class="photo"><img src="projects/21900.webp" alt="Outdoor pole-mounted LED screen showing live cricket" loading="lazy"></div><div class="solution-copy"><h3>Outdoor LED Screens</h3><p>Bright displays for building fronts, public spaces and advertising locations.</p><a class="text-link" data-product="Outdoor LED Screen" href="#contact">Enquire about outdoor screens</a></div></article>
+<article class="solution-card"><div class="photo"><img src="projects/13223.webp" alt="Single-pole outdoor LED billboard" loading="lazy"></div><div class="solution-copy"><h3>Pole-Mount LED Billboard</h3><p>Single-pole and custom support structures for roadside visibility.</p><a class="text-link" data-product="Pole-Mount LED Billboard" href="#contact">Enquire about pole-mount screens</a></div></article>
+<article class="solution-card"><div class="photo"><img src="products/display-23.webp" alt="Curved LED screen design concept" loading="lazy"></div><div class="solution-copy"><h3>Curved &amp; Custom LED Screens</h3><p>Custom-shaped displays for architectural and branded spaces.</p><a class="text-link" data-product="Curved or Custom LED Screen" href="#contact">Discuss a custom screen</a></div></article>
+<article class="solution-card"><div class="photo"><img src="projects/37892.webp" alt="LED display above a luxury retail storefront" loading="lazy"></div><div class="solution-copy"><h3>Retail &amp; Shop-Front Displays</h3><p>Storefront screens for promotions, launches and product campaigns.</p><a class="text-link" data-product="Retail or Shop-Front LED Display" href="#contact">Enquire about retail displays</a></div></article>
+<article class="solution-card"><div class="photo"><img src="projects/37186.webp" alt="Mobile LED advertising truck" loading="lazy"></div><div class="solution-copy"><h3>Mobile LED Van</h3><p>Take campaign content to events, markets and roadshow routes.</p><a class="text-link" data-product="Mobile LED Van" href="#contact">Enquire about an LED van</a></div></article>
+</div></div></section>
+<section class="section application-band"><div class="wrap"><div class="section-head"><p class="eyebrow">Where LED displays work</p><h2>One display. Many ways to connect.</h2><p>Match the screen format to the audience, viewing distance and content.</p></div><div class="applications"><div class="application"><strong>Retail &amp; Showrooms</strong><span>Promotions, product showcases and storefront visibility.</span></div><div class="application"><strong>Auditoriums &amp; Events</strong><span>Stage backdrops, presentations and live event content.</span></div><div class="application"><strong>Hospitals &amp; Institutions</strong><span>Information, wayfinding and public communication.</span></div><div class="application"><strong>Outdoor Advertising</strong><span>Roadside campaigns, commercial areas and public spaces.</span></div></div></div></section>
+<section class="section"><div class="wrap"><div class="section-head center"><p class="eyebrow blue">Why LUMOORA DISPLAY</p><h2>Support through every project stage.</h2><p>Clear planning and practical support help your screen fit the site and perform as intended.</p></div><div class="features-grid"><article class="why-card"><span class="icon" aria-hidden="true">01</span><h3>Made to Fit</h3><p>Screen size, format and cabinet setup planned around your available space.</p></article><article class="why-card"><span class="icon" aria-hidden="true">02</span><h3>Product Guidance</h3><p>Discuss pixel pitch, viewing distance, brightness and intended use before choosing.</p></article><article class="why-card"><span class="icon" aria-hidden="true">03</span><h3>Installation</h3><p>On-site coordination for mounting, screen setup and commissioning.</p></article><article class="why-card"><span class="icon" aria-hidden="true">04</span><h3>After-Sales Support</h3><p>Technical assistance and a 1-year warranty for added peace of mind.</p></article></div></div></section>
+<section class="section alt" id="projects"><div class="wrap"><div class="section-head center"><p class="eyebrow blue">Selected Projects</p><h2>LED displays in real settings.</h2><p>Selected project photos, workshop tests and design concepts from the LED SURAT / LUMOORA team portfolio.</p><a class="btn outline" href="#project-videos">Watch project videos</a></div><div class="project-tools" role="group" aria-label="Filter project photos"><button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Projects</button><button class="filter-btn" type="button" data-filter="outdoor" aria-pressed="false">Outdoor &amp; Pole Mount</button><button class="filter-btn" type="button" data-filter="retail" aria-pressed="false">Retail &amp; Commercial</button><button class="filter-btn" type="button" data-filter="installation" aria-pressed="false">Installation</button><button class="filter-btn" type="button" data-filter="indoor" aria-pressed="false">Indoor</button><button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">Mobile LED</button><button class="filter-btn" type="button" data-filter="creative" aria-pressed="false">Brand Creatives</button></div><div class="project-grid">
+<figure class="project-card latest-project" data-category="retail"><a class="project-image" href="projects/lumoora-aromagic-storefront.webp" target="_blank" rel="noopener" aria-label="Open full image: AroMagic storefront LED display"><img src="projects/lumoora-aromagic-storefront.webp" alt="AroMagic storefront LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>AroMagic storefront LED display</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="retail"><a class="project-image" href="projects/36819.webp" target="_blank" rel="noopener" aria-label="Open full image: InterHome Furniture commercial LED display"><img src="projects/36819.webp" alt="InterHome Furniture commercial LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>InterHome Furniture commercial LED display</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="mobile"><a class="project-image" href="projects/37186.webp" target="_blank" rel="noopener" aria-label="Open full image: Mobile LED advertising truck"><img src="projects/37186.webp" alt="Mobile LED advertising truck" loading="lazy" decoding="async"></a><figcaption><span class="tag">Mobile</span><strong>Mobile LED advertising truck</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="installation"><a class="project-image" href="projects/outdoor-led-assembly-01.webp" target="_blank" rel="noopener" aria-label="Open full image: Large outdoor LED screen — assembly view"><img src="projects/outdoor-led-assembly-01.webp" alt="Large outdoor LED screen — assembly view" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Large outdoor LED screen — assembly view</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="installation"><a class="project-image" href="projects/outdoor-led-assembly-02.webp" target="_blank" rel="noopener" aria-label="Open full image: Large outdoor LED screen — second view"><img src="projects/outdoor-led-assembly-02.webp" alt="Large outdoor LED screen — second view" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Large outdoor LED screen — second view</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="installation"><a class="project-image" href="projects/rooftop-led-steel-frame.webp" target="_blank" rel="noopener" aria-label="Open full image: Rooftop LED display support structure"><img src="projects/rooftop-led-steel-frame.webp" alt="Rooftop LED display support structure" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Rooftop LED display support structure</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="creative"><a class="project-image" href="projects/lumoora-rooftop-360-showcase.webp" target="_blank" rel="noopener" aria-label="Open full image: 360° rooftop LED display showcase"><img src="projects/lumoora-rooftop-360-showcase.webp" alt="360° rooftop LED display showcase" loading="lazy" decoding="async"></a><figcaption><span class="tag">Brand creative</span><strong>360° rooftop LED display showcase</strong></figcaption></figure>
+<figure class="project-card latest-project" data-category="creative"><a class="project-image" href="projects/lumoora-double-pole-showcase.webp" target="_blank" rel="noopener" aria-label="Open full image: Double-pole LED display showcase"><img src="projects/lumoora-double-pole-showcase.webp" alt="Double-pole LED display showcase" loading="lazy" decoding="async"></a><figcaption><span class="tag">Brand creative</span><strong>Double-pole LED display showcase</strong></figcaption></figure>
+<figure class="project-card original-project" data-category="outdoor"><a class="project-image" href="projects/original-79779.webp" target="_blank" rel="noopener" aria-label="Open full image: Vertical outdoor LED display"><img src="projects/original-79779.webp" alt="Vertical outdoor LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Vertical outdoor LED display</strong></figcaption></figure>
+<figure class="project-card original-project" data-category="indoor"><a class="project-image" href="projects/original-78061.webp" target="_blank" rel="noopener" aria-label="Open full image: Indoor LED video wall installation"><img src="projects/original-78061.webp" alt="Indoor LED video wall installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Indoor</span><strong>Indoor LED video wall installation</strong></figcaption></figure>
+<figure class="project-card original-project" data-category="retail"><a class="project-image" href="projects/original-198742.webp" target="_blank" rel="noopener" aria-label="Open full image: Indrivar storefront LED screen"><img src="projects/original-198742.webp" alt="Indrivar storefront LED screen" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Indrivar storefront LED screen</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/10770.webp" target="_blank" rel="noopener" aria-label="Open full image: Outdoor screen installation in progress"><img src="projects/10770.webp" alt="Outdoor screen installation in progress" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Outdoor screen installation in progress</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/12651.webp" target="_blank" rel="noopener" aria-label="Open full image: LED display installation at a temple entrance"><img src="projects/12651.webp" alt="LED display installation at a temple entrance" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>LED display installation at a temple entrance</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/13223.webp" target="_blank" rel="noopener" aria-label="Open full image: Pole-mounted outdoor LED display"><img src="projects/13223.webp" alt="Pole-mounted outdoor LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Pole-mounted outdoor LED display</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/17820.webp" target="_blank" rel="noopener" aria-label="Open full image: Illuminated roadside advertising display"><img src="projects/17820.webp" alt="Illuminated roadside advertising display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Illuminated roadside advertising display</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/17935.webp" target="_blank" rel="noopener" aria-label="Open full image: Retail advertising on LED screen"><img src="projects/17935.webp" alt="Retail advertising on LED screen" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Retail advertising on LED screen</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/18442.webp" target="_blank" rel="noopener" aria-label="Open full image: Team portfolio — display installation"><img src="projects/18442.webp" alt="Team portfolio — display installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Team portfolio — display installation</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/19863.webp" target="_blank" rel="noopener" aria-label="Open full image: Roadside display and mobile advertising"><img src="projects/19863.webp" alt="Roadside display and mobile advertising" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Roadside display and mobile advertising</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/20083.webp" target="_blank" rel="noopener" aria-label="Open full image: Market-area advertising display"><img src="projects/20083.webp" alt="Market-area advertising display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Market-area advertising display</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/20084.webp" target="_blank" rel="noopener" aria-label="Open full image: Indoor LED display during installation"><img src="projects/20084.webp" alt="Indoor LED display during installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Indoor LED display during installation</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/20242.webp" target="_blank" rel="noopener" aria-label="Open full image: Retail frontage display installation"><img src="projects/20242.webp" alt="Retail frontage display installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Retail frontage display installation</strong></figcaption></figure>
+<figure class="project-card" data-category="creative"><a class="project-image" href="projects/20431.webp" target="_blank" rel="noopener" aria-label="Open full image: Team portfolio — display campaign creative"><img src="projects/20431.webp" alt="Team portfolio — display campaign creative" loading="lazy" decoding="async"></a><figcaption><span class="tag">Creative</span><strong>Team portfolio — display campaign creative</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/21900.webp" target="_blank" rel="noopener" aria-label="Open full image: Outdoor LED screen showing live cricket"><img src="projects/21900.webp" alt="Outdoor LED screen showing live cricket" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Outdoor LED screen showing live cricket</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/22025.webp" target="_blank" rel="noopener" aria-label="Open full image: LED display at Lotus Children Hospital"><img src="projects/22025.webp" alt="LED display at Lotus Children Hospital" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>LED display at Lotus Children Hospital</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/22110.webp" target="_blank" rel="noopener" aria-label="Open full image: BiliPatra Jewels storefront LED display"><img src="projects/22110.webp" alt="BiliPatra Jewels storefront LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>BiliPatra Jewels storefront LED display</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/22428.webp" target="_blank" rel="noopener" aria-label="Open full image: Night-time roadside LED display"><img src="projects/22428.webp" alt="Night-time roadside LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Night-time roadside LED display</strong></figcaption></figure>
+<figure class="project-card" data-category="creative"><a class="project-image" href="projects/36828.webp" target="_blank" rel="noopener" aria-label="Open full image: LED screen installation campaign creative"><img src="projects/36828.webp" alt="LED screen installation campaign creative" loading="lazy" decoding="async"></a><figcaption><span class="tag">Creative</span><strong>LED screen installation campaign creative</strong></figcaption></figure>
+<figure class="project-card" data-category="creative"><a class="project-image" href="projects/36851.webp" target="_blank" rel="noopener" aria-label="Open full image: LUMOORA storefront display creative"><img src="projects/36851.webp" alt="LUMOORA storefront display creative" loading="lazy" decoding="async"></a><figcaption><span class="tag">Creative</span><strong>LUMOORA storefront display creative</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/36982.webp" target="_blank" rel="noopener" aria-label="Open full image: Outdoor pole-mount screen installation"><img src="projects/36982.webp" alt="Outdoor pole-mount screen installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Outdoor pole-mount screen installation</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/37164.webp" target="_blank" rel="noopener" aria-label="Open full image: LUMOORA retail frontage display"><img src="projects/37164.webp" alt="LUMOORA retail frontage display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>LUMOORA retail frontage display</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/37173.webp" target="_blank" rel="noopener" aria-label="Open full image: Outdoor display at an industrial campus"><img src="projects/37173.webp" alt="Outdoor display at an industrial campus" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Outdoor display at an industrial campus</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/37189.webp" target="_blank" rel="noopener" aria-label="Open full image: Roadside display in a 360-degree streetscape"><img src="projects/37189.webp" alt="Roadside display in a 360-degree streetscape" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Roadside display in a 360-degree streetscape</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/37199.webp" target="_blank" rel="noopener" aria-label="Open full image: Rooftop LED display installation"><img src="projects/37199.webp" alt="Rooftop LED display installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Rooftop LED display installation</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/37217.webp" target="_blank" rel="noopener" aria-label="Open full image: Rooftop screen structure installation"><img src="projects/37217.webp" alt="Rooftop screen structure installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Rooftop screen structure installation</strong></figcaption></figure>
+<figure class="project-card" data-category="outdoor"><a class="project-image" href="projects/37220.webp" target="_blank" rel="noopener" aria-label="Open full image: Festival content on an LED display"><img src="projects/37220.webp" alt="Festival content on an LED display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Outdoor</span><strong>Festival content on an LED display</strong></figcaption></figure>
+<figure class="project-card" data-category="installation"><a class="project-image" href="projects/37368.webp" target="_blank" rel="noopener" aria-label="Open full image: Hydra-assisted LED screen installation"><img src="projects/37368.webp" alt="Hydra-assisted LED screen installation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Installation</span><strong>Hydra-assisted LED screen installation</strong></figcaption></figure>
+<figure class="project-card" data-category="retail"><a class="project-image" href="projects/37892.webp" target="_blank" rel="noopener" aria-label="Open full image: Stylito retail storefront display"><img src="projects/37892.webp" alt="Stylito retail storefront display" loading="lazy" decoding="async"></a><figcaption><span class="tag">Retail</span><strong>Stylito retail storefront display</strong></figcaption></figure>
+<figure class="project-card" data-category="indoor"><a class="project-image" href="projects/7289.webp" target="_blank" rel="noopener" aria-label="Open full image: Indoor LED video wall in operation"><img src="projects/7289.webp" alt="Indoor LED video wall in operation" loading="lazy" decoding="async"></a><figcaption><span class="tag">Indoor</span><strong>Indoor LED video wall in operation</strong></figcaption></figure></div></div></section>
+<section class="section" id="project-videos"><div class="wrap"><div class="section-head center"><p class="eyebrow blue">Project videos</p><h2>See our LED displays in action.</h2><p>Project footage, promotional reels and a retail display concept.</p></div><div class="video-grid"><article class="video-card"><video controls playsinline preload="none" poster="project-videos/VID-20261126-WA0038.jpg" aria-label="Retail storefront LED display footage"><source src="project-videos/VID-20261126-WA0038.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/VID-20261126-WA0038.mp4">Open video</a></video><div class="video-copy"><span class="tag">Retail</span><h3>Retail storefront LED display footage</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/112171.jpg" aria-label="Vertical commercial façade display"><source src="project-videos/112171.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/112171.mp4">Open video</a></video><div class="video-copy"><span class="tag">Retail</span><h3>Vertical commercial façade display</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/63880.jpg" aria-label="Outdoor LED display at night"><source src="project-videos/63880.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/63880.mp4">Open video</a></video><div class="video-copy"><span class="tag">Outdoor</span><h3>Outdoor LED display at night</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/71767.jpg" aria-label="Mobile shop LED display"><source src="project-videos/71767.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/71767.mp4">Open video</a></video><div class="video-copy"><span class="tag">Retail</span><h3>Mobile shop LED display</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/LED_Video_HDR_Enhanced.jpg" aria-label="Indoor retail video display"><source src="project-videos/LED_Video_HDR_Enhanced.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/LED_Video_HDR_Enhanced.mp4">Open video</a></video><div class="video-copy"><span class="tag">Indoor</span><h3>Indoor retail video display</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/Lumoora_Final_Voice_Reel.jpg" aria-label="Entertainment venue vertical LED display"><source src="project-videos/Lumoora_Final_Voice_Reel.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/Lumoora_Final_Voice_Reel.mp4">Open video</a></video><div class="video-copy"><span class="tag">Project reel</span><h3>Entertainment venue vertical LED display</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/VID-20261217-WA0010.jpg" aria-label="Portrait LED display installation"><source src="project-videos/VID-20261217-WA0010.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/VID-20261217-WA0010.mp4">Open video</a></video><div class="video-copy"><span class="tag">Indoor</span><h3>Portrait LED display installation</h3></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="project-videos/gemini_generated_video_fa5d1483.jpg" aria-label="Retail advertising display concept"><source src="project-videos/gemini_generated_video_fa5d1483.mp4" type="video/mp4">Your browser does not support video playback. <a href="project-videos/gemini_generated_video_fa5d1483.mp4">Open video</a></video><div class="video-copy"><span class="tag">Design concept</span><h3>Retail advertising display concept</h3></div></article>
+</div></div></section>
+<section class="section alt" id="approach"><div class="wrap"><div class="section-head center"><p class="eyebrow blue">How We Work</p><h2>A clear path from idea to installation.</h2></div><div class="steps-grid"><article class="step"><span class="step-no">STEP 01</span><h3>Share Your Site &amp; Requirements</h3><p>Tell us the location, approximate screen size, viewing distance and what you want to display.</p></article><article class="step"><span class="step-no">STEP 02</span><h3>Plan the Right Configuration</h3><p>We discuss the display format, pixel pitch, cabinet arrangement and installation approach.</p></article><article class="step"><span class="step-no">STEP 03</span><h3>Manufacture, Install &amp; Support</h3><p>Our team coordinates screen manufacturing, installation and setup for the project.</p></article></div></div></section>
+<section class="section contact-section" id="contact"><div class="wrap contact-grid"><div><p class="eyebrow blue">Contact LUMOORA DISPLAY</p><h2>Tell us about your LED screen project.</h2><p class="muted">Share your city, approximate width and height, and the place where you plan to install the display. Our team can help you choose a suitable option.</p><div class="contact-details"><div class="contact-item"><span aria-hidden="true">☎</span><div><b>Call or WhatsApp</b><a href="tel:+919054973221">+91 90549 73221</a><a href="tel:+918160174626">+91 81601 74626</a></div></div><div class="contact-item"><span aria-hidden="true">✉</span><div><b>Email</b><a href="mailto:lumooradisplay@gmail.com">lumooradisplay@gmail.com</a></div></div><div class="contact-item"><span aria-hidden="true">⌖</span><div><b>Based in</b><span>96, Adarsh Gold Industrial Estate, near CISF Camp, behind Abhishree Estate, Odhav, Ahmedabad, Gujarat 382415, India · Serving projects across India</span></div></div></div></div><form class="contact-form" id="quote"><label>Your Name<input name="name" autocomplete="name" required maxlength="100" placeholder="Enter your name"></label><label>Phone Number<input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="Enter your phone number"></label><label>Display Type<select name="product" id="product" required><option value="">Choose a display type</option><option>Indoor LED Video Wall</option><option>Outdoor LED Screen</option><option>Pole-Mount LED Billboard</option><option>Curved or Custom LED Screen</option><option>Retail or Shop-Front LED Display</option><option>Mobile LED Van</option><option>Auditorium or Conference Room Screen</option><option>Help me choose</option></select></label><label>Project Details<textarea name="details" rows="4" maxlength="800" placeholder="City, approximate width × height, and intended use"></textarea></label><button class="btn" type="submit">Send Enquiry on WhatsApp</button><p class="hint">Your enquiry will open in WhatsApp for you to review and send.</p></form></div></section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#home" aria-label="LUMOORA DISPLAY home"><img class="brand-logo" src="lumoora-logo.png" alt="LUMOORA DISPLAY — Brighter Displays. Bigger Impact."></a><span>LED Screen Manufacturer · Ahmedabad, Gujarat</span><div class="footer-links"><a href="#products">Products</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Lumoora+Display+Odhav+Ahmedabad" target="_blank" rel="noopener">Find us on Maps</a></div><span>© <span id="year">2026</span> LUMOORA DISPLAY. All rights reserved.</span></div></footer>
+<script>
+const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('#navlinks');menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+const hero=document.querySelector('#home-hero');const slideButtons=[...document.querySelectorAll('.hero-slide-controls button')];const slideStatus=document.querySelector('#slide-status');const heroSlides=['projects/37189.webp','projects/37892.webp','projects/22110.webp','projects/37368.webp'];let activeSlide=0;let slideTimer;function showSlide(index){activeSlide=(index+heroSlides.length)%heroSlides.length;hero.style.setProperty('--slide-image',`url("${heroSlides[activeSlide]}")`);slideButtons.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===activeSlide)));slideStatus.textContent=`Project photo ${activeSlide+1} of ${heroSlides.length}`;}slideButtons.forEach((button,i)=>button.addEventListener('click',()=>{showSlide(i);clearInterval(slideTimer);slideTimer=setInterval(()=>showSlide(activeSlide+1),5500);}));if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){slideTimer=setInterval(()=>showSlide(activeSlide+1),5500);}
+const cards=[...document.querySelectorAll('.project-card')];document.querySelectorAll('.filter-btn').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('.filter-btn').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));cards.forEach(card=>card.hidden=filter!=='all'&&card.dataset.category!==filter);}));
+const product=document.querySelector('#product');document.querySelectorAll('[data-product]').forEach(link=>link.addEventListener('click',()=>{product.value=link.dataset.product;}));document.querySelector('#quote').addEventListener('submit',event=>{event.preventDefault();const f=new FormData(event.currentTarget);const message=['Hello LUMOORA DISPLAY, I would like a quotation for an LED screen.','',`Name: ${f.get('name')}`,`Phone: ${f.get('phone')}`,`Display: ${f.get('product')}`,`Project details: ${f.get('details')}`].join('\n');location.href='https://wa.me/919054973221?text='+encodeURIComponent(message);});
+document.querySelector('#year').textContent=new Date().getFullYear();
+</script>
+</body></html>
